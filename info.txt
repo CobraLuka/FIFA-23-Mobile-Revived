@@ -1,0 +1,7 @@
+name: Singular-v12.0.8-f4850668.master
+env: release
+git_commit: f4850668
+git_branch: master
+version_name: 12.0.8
+version_code:1
+build_date: Tue, 18 Oct 2022 16:16:26 +0300
